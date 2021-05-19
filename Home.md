@@ -1,1 +1,4 @@
-Welcome to the dev-manual wiki!
+# 開発用マニュアル
+## [Trelloのタスク管理方法](https://github.com/kbc18a11/dev-manual/wiki/Trello%E3%81%AE%E3%82%BF%E3%82%B9%E3%82%AF%E7%AE%A1%E7%90%86%E6%96%B9%E6%B3%95)
+## [コーディングルール](https://github.com/kbc18a11/dev-manual/wiki/%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%AB)
+## [プルリクエストの方法](https://github.com/kbc18a11/dev-manual/wiki/%E3%83%97%E3%83%AB%E3%83%AA%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%E3%81%AE%E6%96%B9%E6%B3%95)
