@@ -5,7 +5,8 @@
 
 ![](https://github.com/kbc18a11/dev-manual/blob/master/%E3%82%BF%E3%82%B9%E3%82%AF1.PNG)
 
-3. 以下のウインドウで、[担当者](https://github.com/kbc18a11/dev-manual/wiki/Trello%E3%81%AE%E3%82%BF%E3%82%B9%E3%82%AF%E7%AE%A1%E7%90%86%E6%96%B9%E6%B3%95#%E6%8B%85%E5%BD%93%E8%80%85%E3%81%AE%E8%A8%AD%E5%AE%9A),[ラベル(タスクの状態)](https://github.com/kbc18a11/dev-manual/wiki/Trello%E3%81%AE%E3%82%BF%E3%82%B9%E3%82%AF%E7%AE%A1%E7%90%86%E6%96%B9%E6%B3%95#%E3%82%BF%E3%82%B9%E3%82%AF%E3%81%AE%E7%8A%B6%E6%85%8B%E7%AE%A1%E7%90%86%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)を設定する
+3. 以下のウインドウで、[担当者](https://github.com/kbc18a11/dev-manual/wiki/Trello%E3%81%AE%E3%82%BF%E3%82%B9%E3%82%AF%E7%AE%A1%E7%90%86%E6%96%B9%E6%B3%95#%E6%8B%85%E5%BD%93%E8%80%85%E3%81%AE%E8%A8%AD%E5%AE%9A)
+・[ラベル(タスクの状態)](https://github.com/kbc18a11/dev-manual/wiki/Trello%E3%81%AE%E3%82%BF%E3%82%B9%E3%82%AF%E7%AE%A1%E7%90%86%E6%96%B9%E6%B3%95#%E3%82%BF%E3%82%B9%E3%82%AF%E3%81%AE%E7%8A%B6%E6%85%8B%E7%AE%A1%E7%90%86%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)を設定する
 ![](https://github.com/kbc18a11/dev-manual/blob/master/%E3%82%BF%E3%82%B9%E3%82%AF3.png)
 
 4. 作業が終了した場合は、
