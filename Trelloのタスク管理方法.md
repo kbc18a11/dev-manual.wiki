@@ -9,7 +9,7 @@
 ・[ラベル(タスクの状態)](https://github.com/kbc18a11/dev-manual/wiki/Trello%E3%81%AE%E3%82%BF%E3%82%B9%E3%82%AF%E7%AE%A1%E7%90%86%E6%96%B9%E6%B3%95#%E3%82%BF%E3%82%B9%E3%82%AF%E3%81%AE%E7%8A%B6%E6%85%8B%E7%AE%A1%E7%90%86%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)を設定する
 ![](https://github.com/kbc18a11/dev-manual/blob/master/%E3%82%BF%E3%82%B9%E3%82%AF3.png)
 
-4. 作業が終了した場合は、
+4. 作業が終了した場合は、カードを終了リストに移動させる
 
 ### 担当者の設定
 **メンバー**ボタンを押して、担当者を選択する。  
