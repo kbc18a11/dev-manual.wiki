@@ -26,13 +26,13 @@
 # BD構造
 ## MySQL
 ### TemplatePixelArt(テンプレートのドット絵)
-| カラム名 | 型 | primary | option | description |
-----|---- |---- |---- |---- |
-| id | int | ○ | auto_increment | ID |
-| name | varchar(255) |  | unique | ドット絵の名前 |
-| dotsId | varchar(255) |  | unique | Dotsドキュメントの_id |
-| create_at | date |  |  | 作成日時 |
-| update_at | date |  |  | 更新日時 |
+| カラム名 | 型 | primary | option | not null | description |
+----| ---- | ---- | ---- | ---- | ---- |
+| id | int | ○ | auto_increment | ○ | ID |
+| name | varchar(255) |  | unique | ○ | ドット絵の名前 |
+| dotsId | varchar(255) |  | unique | ○ | Dotsドキュメントの_id |
+| create_at | date |  |  | ○ | 作成日時 |
+| update_at | date |  |  | ○ | 更新日時 |
 
 ## MongoDB
 ### Dots(ドット絵の構造)
