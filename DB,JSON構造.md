@@ -27,7 +27,8 @@
 # BD構造
 ## MySQL
 ### TemplatePixelArt(テンプレートのドット絵)
-| TH1 | TH2 |
-----|---- 
-| TD1 | TD3 |
-| TD2 | TD4 |
+| カラム名 | 型 | primary | option | description |
+----|---- |---- |---- |---- |
+| id | int | ○ | auto_increment | ID |
+| name | varchar(255) |  |  | ドット絵の名前 |
+| dotsId | varchar(255) |  |  | Dotsドキュメントの_id |
