@@ -29,8 +29,8 @@
 | カラム名 | 型 | primary | option | description |
 ----|---- |---- |---- |---- |
 | id | int | ○ | auto_increment | ID |
-| name | varchar(255) |  |  | ドット絵の名前 |
-| dotsId | varchar(255) |  |  | Dotsドキュメントの_id |
+| name | varchar(255) |  | unique | ドット絵の名前 |
+| dotsId | varchar(255) |  | unique | Dotsドキュメントの_id |
 
 ## MongoDB
 ### Dots(ドット絵の構造)
