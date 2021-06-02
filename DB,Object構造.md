@@ -31,6 +31,8 @@
 | id | int | ○ | auto_increment | ID |
 | name | varchar(255) |  | unique | ドット絵の名前 |
 | dotsId | varchar(255) |  | unique | Dotsドキュメントの_id |
+| create_at | date |  |  | 作成日 |
+| update_at | date |  |  | 作成日 |
 
 ## MongoDB
 ### Dots(ドット絵の構造)
