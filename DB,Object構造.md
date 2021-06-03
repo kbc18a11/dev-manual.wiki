@@ -37,6 +37,14 @@
 | カラム名 | 型 | primary | option | not null | foreignkey |description |
 ----| ---- | ---- | ---- | ---- | ---- | ---- |
 | id | int | ○ | auto_increment | ○ |  | ID |
-| templatePixelArtId | varchar(255) |  | unique | ○ |  | |
+| templatePixelArtId | varchar(255) |  | unique | ○ | templatePixelArt | templatePixelArtの外部キー |
+| create_at | date |  |  | ○ |  | 作成日時 |
+| update_at | date |  |  | ○ |  | 更新日時 |
+
+### row(ドット行)
+| カラム名 | 型 | primary | option | not null | foreignkey |description |
+----| ---- | ---- | ---- | ---- | ---- | ---- |
+| id | int | ○ | auto_increment | ○ |  | ID |
+| colId | varchar(255) |  | unique | ○ | col | colの外部キー |
 | create_at | date |  |  | ○ |  | 作成日時 |
 | update_at | date |  |  | ○ |  | 更新日時 |
