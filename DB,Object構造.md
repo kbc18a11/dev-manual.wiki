@@ -45,7 +45,10 @@
 ----| ---- | ---- | ---- | ---- | ---- | ---- |
 | id | int | ○ | auto_increment |  |  | ID |
 | colId | varchar(255) |  | unique |  | col | colの外部キー |
-| x | varchar(1) |  |  |  |  | 横方向の位置 |
-| y | varchar(1) |  |  |  |  | 縦方向の位置 |
+| x | int |  |  |  |  | 横方向の位置 |
+| y | int |  |  |  |  | 縦方向の位置 |
+| red | varchar(1) |  |  |  |  | 赤 |
+| green | varchar(1) |  |  |  |  | 緑 |
+| bule | varchar(1) |  |  |  |  | 青 |
 | create_at | date |  |  |  |  | 作成日時 |
 | update_at | date |  |  |  |  | 更新日時 |
