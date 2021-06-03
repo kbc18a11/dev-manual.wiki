@@ -8,13 +8,12 @@
     [
        {
          x: 1, // 横方向の位置
+         y: 1, // 縦方向の位置
          // 色のステータス,
          // 0:その色を割当てない,1：その色を割り当てる
-         color: {
-           red: '0 or 1',
-           green: '0 or 1',
-           bule: '0 or 1'
-         }
+         red: '0 or 1',
+         green: '0 or 1',
+         bule: '0 or 1'
        }
        ...(合計で32個存在する)
     ]
@@ -46,5 +45,7 @@
 ----| ---- | ---- | ---- | ---- | ---- | ---- |
 | id | int | ○ | auto_increment |  |  | ID |
 | colId | varchar(255) |  | unique |  | col | colの外部キー |
+| x | varchar(1) |  |  |  |  | 横方向の位置 |
+| y | varchar(1) |  |  |  |  | 縦方向の位置 |
 | create_at | date |  |  |  |  | 作成日時 |
 | update_at | date |  |  |  |  | 更新日時 |
