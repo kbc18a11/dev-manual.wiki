@@ -25,7 +25,7 @@
 
 # BD構造
 ## MySQL
-### TemplatePixelArt(テンプレートのドット絵)
+### templatePixelArt(テンプレートのドット絵)
 | カラム名 | 型 | primary | option | not null | description |
 ----| ---- | ---- | ---- | ---- | ---- |
 | id | int | ○ | auto_increment | ○ | ID |
@@ -35,7 +35,7 @@
 | update_at | date |  |  | ○ | 更新日時 |
 
 ## MongoDB
-### Dots(ドット絵の構造)
+### dots(ドット絵の構造)
 ```ts
 {
   _id:'ID',
