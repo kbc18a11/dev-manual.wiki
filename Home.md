@@ -6,4 +6,4 @@
 
 # 外部リンク関係
 ## [企画書兼仕様書](https://docs.google.com/document/d/1qZhWv1jsHQe72p29kLjC9hT6dRsFq2kZxRqs46fD9aI/edit)
-## [APIリポジトリ](https://github.com/kbc18a11/dotpika-api)
+## [APIリポジトリ](https://github.com/kbc18a11/-dotpika-api)
