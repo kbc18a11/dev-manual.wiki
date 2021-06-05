@@ -28,7 +28,7 @@
 | カラム名 | 型 | primary | option | null | foreignkey |description |
 ----| ---- | ---- | ---- | ---- | ---- | ---- |
 | id | uuid | ○ | auto_increment |  |  | ID |
-| name | varchar(255) |  | unique |  |  | ドット絵の名前 |
+| name | varchar(20) |  | unique |  |  | ドット絵の名前 |
 | createAt | date |  |  |  |  | 作成日時 |
 | updateAt | date |  |  |  |  | 更新日時 |
 
