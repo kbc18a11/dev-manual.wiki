@@ -44,7 +44,7 @@
 | カラム名 | 型 | primary | option | null | foreignkey |description |
 ----| ---- | ---- | ---- | ---- | ---- | ---- |
 | id | uuid | ○ | auto_increment |  |  | ID |
-| colId | varchar(255) |  | unique |  | col | colの外部キー |
+| colId | varchar(255) |  |  |  | col | colの外部キー |
 | x | int |  |  |  |  | 横方向の位置 |
 | y | int |  |  |  |  | 縦方向の位置 |
 | red | varchar(1) |  |  |  |  | 赤 |
