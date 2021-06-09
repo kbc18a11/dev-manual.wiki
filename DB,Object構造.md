@@ -47,8 +47,8 @@
 | colId | varchar(255) |  |  |  | col | colの外部キー |
 | x | int |  |  |  |  | 横方向の位置 |
 | y | int |  |  |  |  | 縦方向の位置 |
-| red | varchar(1) |  |  |  |  | 赤 |
-| green | varchar(1) |  |  |  |  | 緑 |
-| bule | varchar(1) |  |  |  |  | 青 |
+| red | varchar(1) |  |  |  |  | 赤,1が点灯、0が消灯 |
+| green | varchar(1) |  |  |  |  | 緑,1が点灯、0が消灯 |
+| bule | varchar(1) |  |  |  |  | 青,1が点灯、0が消灯 |
 | createAt | date |  |  |  |  | 作成日時 |
 | updateAt | date |  |  |  |  | 更新日時 |
