@@ -33,7 +33,7 @@
 | createAt | date |  |  |  |  | 作成日時 |
 | updateAt | date |  |  |  |  | 更新日時 |
 
-### col(ドット列)
+### row(ドット行)
 | カラム名 | 型 | primary | option | null | foreignkey |description |
 ----| ---- | ---- | ---- | ---- | ---- | ---- |
 | id | uuid | ○ | auto_increment |  |  | ID |
@@ -41,11 +41,11 @@
 | createAt | date |  |  |  |  | 作成日時 |
 | updateAt | date |  |  |  |  | 更新日時 |
 
-### row(ドット行)
+### dot(ドット)
 | カラム名 | 型 | primary | option | null | foreignkey |description |
 ----| ---- | ---- | ---- | ---- | ---- | ---- |
 | id | uuid | ○ | auto_increment |  |  | ID |
-| colId | varchar(255) |  |  |  | col | colの外部キー |
+| rowId | varchar(255) |  |  |  | row | rowの外部キー |
 | x | int |  |  |  |  | 横方向の位置 |
 | y | int |  |  |  |  | 縦方向の位置 |
 | red | varchar(1) |  |  |  |  | 赤, 1が点灯、0が消灯 |
