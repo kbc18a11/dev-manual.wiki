@@ -33,7 +33,7 @@
 | createAt | date |  |  |  |  | 作成日時 |
 | updateAt | date |  |  |  |  | 更新日時 |
 
-### col(ドット行)
+### col(ドット列)
 | カラム名 | 型 | primary | option | null | foreignkey |description |
 ----| ---- | ---- | ---- | ---- | ---- | ---- |
 | id | uuid | ○ | auto_increment |  |  | ID |
@@ -41,7 +41,7 @@
 | createAt | date |  |  |  |  | 作成日時 |
 | updateAt | date |  |  |  |  | 更新日時 |
 
-### row(ドット列)
+### row(ドット行)
 | カラム名 | 型 | primary | option | null | foreignkey |description |
 ----| ---- | ---- | ---- | ---- | ---- | ---- |
 | id | uuid | ○ | auto_increment |  |  | ID |
