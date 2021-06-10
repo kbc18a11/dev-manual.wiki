@@ -29,7 +29,7 @@
 ----| ---- | ---- | ---- | ---- | ---- | ---- |
 | id | uuid | ○ | auto_increment |  |  | ID |
 | name | varchar(20) |  | unique |  |  | ドット絵の名前 |
-| exampleImage | varchar(1500) |  |  |  |  | LEDに光らせた場合の画像 |
+| exampleImage | varchar(1024) |  |  |  |  | LEDに光らせた場合の画像 |
 | createAt | date |  |  |  |  | 作成日時 |
 | updateAt | date |  |  |  |  | 更新日時 |
 
