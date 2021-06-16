@@ -24,7 +24,7 @@
 
 # BD構造
 ## MySQL
-### templatePixelArt(テンプレートのドット絵)
+### tamplate_pixel_art(テンプレートのドット絵)
 | カラム名 | 型 | primary | option | null | foreignkey |description |
 ----| ---- | ---- | ---- | ---- | ---- | ---- |
 | id | int | ○ | auto_increment |  |  | ID |
