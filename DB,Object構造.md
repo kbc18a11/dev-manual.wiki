@@ -33,19 +33,11 @@
 | createAt | date |  |  |  |  | 作成日時 |
 | updateAt | date |  |  |  |  | 更新日時 |
 
-### row(ドット行)
-| カラム名 | 型 | primary | option | null | foreignkey |description |
-----| ---- | ---- | ---- | ---- | ---- | ---- |
-| id | int | ○ | auto_increment |  |  | ID |
-| templatePixelArtId | int |  | unique |  | templatePixelArt | templatePixelArtの外部キー |
-| createAt | date |  |  |  |  | 作成日時 |
-| updateAt | date |  |  |  |  | 更新日時 |
-
 ### dot(ドット)
 | カラム名 | 型 | primary | option | null | foreignkey |description |
 ----| ---- | ---- | ---- | ---- | ---- | ---- |
 | id | int | ○ | auto_increment |  |  | ID |
-| rowId | int |  |  |  | row | rowの外部キー |
+| tamplatePixelArtId | int |  |  |  | tamplate_pixel_art | tamplate_pixel_artの外部キー |
 | x | int |  |  |  |  | 横方向の位置 |
 | y | int |  |  |  |  | 縦方向の位置 |
 | red | varchar(1) |  |  |  |  | 赤, 1が点灯、0が消灯 |
